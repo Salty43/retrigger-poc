@@ -1,5 +1,5 @@
 const BUILDS_URL =
-    'https://api.buildkite.com/v2/organizations/__BK_ORG__/pipelines/pipeline/builds';
+    'https://api.buildkite.com/v2/organizations/shrinivasan-sekar/pipelines/pipeline/builds';
 
 // At most this many Pipeline builds are created per PR in any rolling window.
 const MAX_BUILDS_PER_WINDOW = 10;
